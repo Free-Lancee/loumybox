@@ -52,6 +52,29 @@ Les montants (loyers, dépôts) s'affichent en chiffres tabulaires pour s'aligne
 - Coins arrondis discrets : 6 px pour les boutons et champs, 8 px pour les cartes.
 - Largeur de contenu maximale : 1200 px sur ordinateur.
 
+## Tailles d'écran et responsive
+
+Le site web et l'application sont 100 % responsive : chaque écran s'adapte à toutes les largeurs, du petit téléphone au grand écran d'ordinateur. Les formats de maquette (390 px sur mobile, 1440 px sur ordinateur) sont des références de dessin, pas des tailles figées.
+
+| Appareil | Largeur | Point de rupture Tailwind | Mise en page |
+| --- | --- | --- | --- |
+| Petit téléphone (iPhone SE, Android d'entrée de gamme) | 360 à 375 px | par défaut | Une colonne. Taille minimale supportée : rien ne déborde ni n'est coupé |
+| Téléphone standard | 390 à 393 px | par défaut | Une colonne. Format de maquette de référence |
+| Grand téléphone (Pro Max, Plus) | 428 à 430 px | par défaut | Une colonne, plus d'air, aucun élément étiré |
+| Grand téléphone en paysage, petite tablette | 640 px et plus | `sm` | Cartes de box en 2 colonnes |
+| Tablette | 768 px et plus | `md` | Deux colonnes : liste à gauche, détail à droite. Barre d'onglets remplacée par une barre latérale réduite |
+| Petit ordinateur, tablette en paysage | 1024 px et plus | `lg` | Barre latérale complète, tableaux à la place des cartes |
+| Ordinateur | 1280 px et plus | `xl` | Contenu centré, largeur maximale 1200 px |
+
+**Règles :**
+
+- Aucune largeur fixe en dur : seules les marges latérales (16 à 20 px sur mobile, 32 px et plus sur ordinateur) et la largeur maximale de 1200 px sont fixées.
+- Conçu d'abord pour le mobile, puis enrichi aux points de rupture plus larges (approche mobile first de Tailwind).
+- Boutons principaux et champs en pleine largeur sur mobile, à largeur naturelle à partir de `md`.
+- Images et plans de site redimensionnés à la largeur disponible, jamais de défilement horizontal de la page.
+- Textes : tailles mobiles jusqu'à `md`, tailles ordinateur à partir de `lg`.
+- Chaque écran clé est vérifié à 360, 390, 768 et 1440 px avant d'être validé, dans Figma comme dans le code.
+
 ## Composants
 
 | Composant | Style |
